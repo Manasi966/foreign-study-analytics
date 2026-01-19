@@ -1,0 +1,50 @@
+university,country,world_ranking,tuition_usd,scholarship_available
+Harvard University,USA,1,52000,Yes
+MIT,USA,2,53000,Yes
+Stanford University,USA,3,51000,Yes
+University of Toronto,Canada,18,28000,Yes
+McGill University,Canada,31,26000,Yes
+University of Oxford,UK,4,30000,Yes
+University of Cambridge,UK,6,29500,Yes
+Imperial College London,UK,8,31000,Yes
+University of Melbourne,Australia,14,31000,Yes
+Australian National University,Australia,30,30000,Yes
+Technical University of Munich,Germany,50,8000,Yes
+LMU Munich,Germany,54,8500,Yes
+Sorbonne University,France,83,12000,Yes
+University of Bologna,Italy,90,10000,Yes
+Sapienza University of Rome,Italy,134,9800,Yes
+University of Barcelona,Spain,165,9500,Yes
+University of Amsterdam,Netherlands,58,15000,Yes
+Lund University,Sweden,95,14000,Yes
+University of Oslo,Norway,119,12000,Yes
+University of Helsinki,Finland,117,13000,Yes
+University of Copenhagen,Denmark,82,16000,Yes
+Trinity College Dublin,Ireland,98,20000,Yes
+ETH Zurich,Switzerland,9,28000,Yes
+University of Vienna,Austria,124,11000,Yes
+KU Leuven,Belgium,70,13000,Yes
+University of Warsaw,Poland,284,7000,Yes
+Eotvos Lorand University,Hungary,201,7500,Yes
+Charles University,CzechRepublic,248,8000,Yes
+University of Lisbon,Portugal,350,9000,Yes
+National Technical University of Athens,Greece,347,9500,Yes
+University of Tokyo,Japan,23,18000,Yes
+Seoul National University,SouthKorea,29,15000,Yes
+Tsinghua University,China,15,9000,Yes
+National University of Singapore,Singapore,8,25000,Yes
+University of Malaya,Malaysia,65,8000,Yes
+Chulalongkorn University,Thailand,224,8500,Yes
+University of Indonesia,Indonesia,237,7000,Yes
+Vietnam National University,Vietnam,801,6500,Yes
+University of the Philippines,Philippines,404,6000,Yes
+National Taiwan University,Taiwan,77,12000,Yes
+University of Hong Kong,HongKong,26,20000,Yes
+Khalifa University,UAE,181,20000,Yes
+KAUST,SaudiArabia,101,18000,Yes
+Qatar University,Qatar,173,22000,Yes
+Technion,Israel,83,20000,Yes
+University of Auckland,NewZealand,87,26000,Yes
+Lomonosov Moscow State University,Russia,75,9000,Yes
+Middle East Technical University,Turkey,336,8000,Yes
+UNAM,Mexico,93,7500,Yes
